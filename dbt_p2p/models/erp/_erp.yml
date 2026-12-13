@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: erp_po_item
+    columns:
+      - name: case_id
+        tests: [unique, not_null]

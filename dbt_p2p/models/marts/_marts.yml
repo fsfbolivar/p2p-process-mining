@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: activity_table
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: activity
+        tests: [not_null]
+  - name: case_table
+    columns:
+      - name: case_key
+        tests: [unique, not_null]

@@ -1,0 +1,43 @@
+activity,event_code,erp_table,stage,activity_rank,is_date_only,is_rework
+Create Purchase Requisition Item,PR_CREATE,erp_requisition,requisition,10,true,false
+Release Purchase Requisition,PR_RELEASE,erp_requisition,requisition,11,false,false
+SRM: Created,SRM_CREATED,erp_srm_status,srm,20,false,false
+SRM: Awaiting Approval,SRM_AWAIT_APPROVAL,erp_srm_status,srm,21,false,false
+SRM: Complete,SRM_COMPLETE,erp_srm_status,srm,22,false,false
+SRM: Incomplete,SRM_INCOMPLETE,erp_srm_status,srm,22,false,false
+SRM: Held,SRM_HELD,erp_srm_status,srm,22,false,false
+SRM: Ordered,SRM_ORDERED,erp_srm_status,srm,23,false,false
+SRM: Document Completed,SRM_DOC_COMPLETED,erp_srm_status,srm,24,false,false
+SRM: In Transfer to Execution Syst.,SRM_IN_TRANSFER,erp_srm_status,srm,25,false,false
+SRM: Transfer Failed (E.Sys.),SRM_TRANSFER_FAILED,erp_srm_status,srm,26,false,true
+SRM: Change was Transmitted,SRM_CHANGE_TRANSMITTED,erp_srm_status,srm,27,false,false
+SRM: Transaction Completed,SRM_TXN_COMPLETED,erp_srm_status,srm,28,false,false
+SRM: Deleted,SRM_DELETED,erp_srm_status,srm,29,false,false
+Create Purchase Order Item,PO_ITEM_CREATE,erp_po_item,po,30,false,false
+Release Purchase Order,PO_RELEASE,erp_po_change,po,31,false,false
+Receive Order Confirmation,OC_RECEIVE,erp_po_change,po,32,false,false
+Update Order Confirmation,OC_UPDATE,erp_po_change,po,33,false,false
+Change Approval for Purchase Order,CHG_APPROVAL,erp_po_change,po_change,40,false,true
+Change Price,CHG_PRICE,erp_po_change,po_change,40,false,true
+Change Quantity,CHG_QTY,erp_po_change,po_change,40,false,true
+Change Currency,CHG_CURRENCY,erp_po_change,po_change,40,false,true
+Change payment term,CHG_PAYTERM,erp_po_change,po_change,40,false,true
+Change Delivery Indicator,CHG_DELIV_IND,erp_po_change,po_change,40,false,true
+Change Final Invoice Indicator,CHG_FINAL_INV_IND,erp_po_change,po_change,40,false,true
+Change Storage Location,CHG_STORAGE_LOC,erp_po_change,po_change,40,false,true
+Change Rejection Indicator,CHG_REJECT_IND,erp_po_change,po_change,40,false,true
+Block Purchase Order Item,PO_ITEM_BLOCK,erp_po_change,po_change,45,false,false
+Reactivate Purchase Order Item,PO_ITEM_REACTIVATE,erp_po_change,po_change,46,false,false
+Delete Purchase Order Item,PO_ITEM_DELETE,erp_po_change,po_change,47,false,false
+Record Goods Receipt,101,erp_goods_movement,goods_receipt,50,false,false
+Record Service Entry Sheet,SES,erp_goods_movement,goods_receipt,51,false,false
+Cancel Goods Receipt,102,erp_goods_movement,goods_receipt,52,false,true
+Vendor creates invoice,VENDOR_INVOICE,erp_invoice,invoice,60,true,false
+Vendor creates debit memo,VENDOR_DEBIT_MEMO,erp_invoice,invoice,61,true,false
+Record Invoice Receipt,IR_POST,erp_invoice,invoice,65,false,false
+Record Subsequent Invoice,IR_SUBSEQUENT,erp_invoice,invoice,66,false,false
+Cancel Invoice Receipt,IR_CANCEL,erp_invoice,invoice,67,false,true
+Cancel Subsequent Invoice,IR_SUBSEQ_CANCEL,erp_invoice,invoice,68,false,true
+Set Payment Block,PAY_BLOCK_SET,erp_payment,payment,70,false,false
+Remove Payment Block,PAY_BLOCK_REMOVE,erp_payment,payment,71,false,false
+Clear Invoice,CLEAR,erp_payment,payment,80,false,false

@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: bpi
+    meta:
+      external_location: "../data/{name}.parquet"
+    tables:
+      - name: bpi2019

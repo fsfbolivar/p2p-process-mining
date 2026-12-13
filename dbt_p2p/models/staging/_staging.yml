@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_bpi__events
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: case_id
+        tests: [not_null]
+      - name: event_code
+        tests: [not_null]     # ninguna actividad fuera del catálogo
+      - name: event_ts
+        tests: [not_null]
