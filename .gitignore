@@ -7,3 +7,4 @@ __pycache__/
 dbt_p2p/target/
 dbt_p2p/logs/
 dbt_p2p/dbt_packages/
+reports/*.csv
