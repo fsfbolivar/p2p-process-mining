@@ -1,0 +1,40 @@
+[0m13:00:51.551639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57f6b72f60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57f70e9ca0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57f602d040>]}
+
+
+============================== 13:00:51.556489 | fe4c7f4b-9e10-4305-9a9a-9b2ee9fcb307 ==============================
+[0m13:00:51.556489 [info ] [MainThread]: Running with dbt=1.12.8
+[0m13:00:51.557177 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'printer_width': '80', 'fail_fast': 'False', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'invocation_command': 'dbt init dbt_p2p --skip-profile-setup', 'log_path': 'logs', 'quiet': 'False', 'introspect': 'True', 'profiles_dir': '/home/prodir/.dbt', 'static_parser': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'empty': 'None', 'log_format': 'default', 'no_print': 'None', 'debug': 'False', 'use_experimental_parser': 'False'}
+[0m13:00:51.594034 [info ] [MainThread]: A project called dbt_p2p already exists here.
+[0m13:00:51.598488 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.14180452, "process_in_blocks": "70552", "process_kernel_time": 0.938276, "process_mem_max_rss": "123384", "process_out_blocks": "8", "process_user_time": 3.797258}
+[0m13:00:51.599587 [debug] [MainThread]: Command `dbt init` succeeded at 13:00:51.599343 after 0.14 seconds
+[0m13:00:51.600288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57f71bb530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57fb312960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f57f6b72f60>]}
+[0m13:00:51.601133 [debug] [MainThread]: Flushing usage events
+[0m13:01:10.528224 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:03:09.783062 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65064f2bd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65064f1bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f65064f2d20>]}
+
+
+============================== 13:03:09.791317 | 1c622109-546e-45fe-8ee3-61e353329899 ==============================
+[0m13:03:09.791317 [info ] [MainThread]: Running with dbt=1.12.8
+[0m13:03:09.792731 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'fail_fast': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'log_format': 'default', 'printer_width': '80', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'write_json': 'True', 'invocation_command': 'dbt init dbt_p2p --skip-profile-setup', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'use_colors': 'True', 'static_parser': 'True', 'version_check': 'True', 'partial_parse': 'True', 'profiles_dir': '/home/prodir/.dbt', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'use_experimental_parser': 'False', 'introspect': 'True', 'debug': 'False'}
+[0m13:03:09.825947 [debug] [MainThread]: Starter project path: /home/prodir/projects/p2p-process-mining/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m13:03:09.844246 [info ] [MainThread]: Your new dbt project "dbt_p2p" was created!
+Initialized new project in /home/prodir/projects/p2p-process-mining/dbt_p2p/dbt_p2p
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:03:09.847507 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.18627723, "process_in_blocks": "74648", "process_kernel_time": 0.661558, "process_mem_max_rss": "123464", "process_out_blocks": "72", "process_user_time": 4.153719}
+[0m13:03:09.848344 [debug] [MainThread]: Command `dbt init` succeeded at 13:03:09.848111 after 0.19 seconds
+[0m13:03:09.849090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f650615c5f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6506c25790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6505a45d30>]}
+[0m13:03:09.849816 [debug] [MainThread]: Flushing usage events
+[0m13:03:28.671520 [debug] [MainThread]: An error was encountered while trying to flush usage events

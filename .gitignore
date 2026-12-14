@@ -1,1 +1,9 @@
-BPI_Challenge_2019.xes
+.venv/
+data/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.ipynb_checkpoints/
+dbt_p2p/target/
+dbt_p2p/logs/
+dbt_p2p/dbt_packages/

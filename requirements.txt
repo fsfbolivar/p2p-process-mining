@@ -1,0 +1,13 @@
+dbt-adapters==1.25.0
+dbt-common==1.39.0
+dbt-core==1.12.8
+dbt-core-experimental-parser==2.0.15
+dbt-duckdb==1.11.1
+dbt-extractor==0.6.0
+dbt-protos==1.0.615
+duckdb==2.0.1
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+pandas==3.1.2
+pm4py==2.7.23.16
+pyarrow==26.0.1
