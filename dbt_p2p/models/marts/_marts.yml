@@ -6,7 +6,17 @@ models:
         tests: [unique, not_null]
       - name: activity
         tests: [not_null]
+
   - name: case_table
     columns:
       - name: case_key
         tests: [unique, not_null]
+
+  - name: conformance_violations
+    columns:
+      - name: case_key
+        tests: [not_null]
+      - name: rule_id
+        tests:
+          - accepted_values:
+              values: ['C1','C2','C3','C4','C5','C6','C7']
