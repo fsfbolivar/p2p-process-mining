@@ -296,7 +296,7 @@ python -m p2pm.charts
 
 van Dongen, B.F. (2019). *BPI Challenge 2019.* 4TU.ResearchData.
 https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1
-(download: https://figshare.com/articles/dataset/BPI_Challenge_2019/12715853).
+(download: https://data.4tu.nl/articles/_/12715853/1).
 See the dataset page for its license terms. pm4py is used under the AGPL-3.0 license.
 
 **Author:** Felix · [github.com/fsfbolivar](https://github.com/fsfbolivar)
