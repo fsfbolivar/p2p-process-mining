@@ -35,6 +35,16 @@ Scope: 251,646 PO items after data preparation. Deep-dive category:
   - Naive after-the-fact count incl. same-day = 14,964 → overstated 5.6x due to date-only granularity.
 - PO created and deleted: 4,807 items (2.2%).
 
+### Model-based conformance (token replay, pm4py)
+- Reference model v2: optional requisition/confirmation → PO → repeatable cycle of
+  [ goods receipt(s) ∥ vendor invoice → invoice receipt ] → optional block release → clearing.
+- Raw: 68.0% of traces fit, but 18% are open at extraction and 4% deleted POs (right-censoring).
+- **Closed, non-deleted items: 86.5% conformant (93.1% excluding same-day timestamp ambiguity).** Precision 0.998.
+- Residual deviations: 4.2% of items (€59M). Real deviations (PO → payment without GR/invoice;
+  block released before GR) match rule-based checks C2 and C7: two independent methods, same answer.
+- Trading & End Products: lowest conformance (53% raw fit) and slowest AP posting (22 d).
+- Pitfall caught: duplicate activity labels broke token replay (0% fitness); a happy-path sanity check now guards the model.
+
 ## Known limitations
 - Same-day ordering of date-only vendor invoices is ambiguous (variant "Vendor invoice → PO" inflated).
 - No payment terms / due dates → late payment and discount capture not measurable.
