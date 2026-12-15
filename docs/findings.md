@@ -49,3 +49,10 @@ Scope: 251,646 PO items after data preparation. Deep-dive category:
 - Same-day ordering of date-only vendor invoices is ambiguous (variant "Vendor invoice → PO" inflated).
 - No payment terms / due dates → late payment and discount capture not measurable.
 - Values use cumulative net worth at PO creation; no line-level GR/invoice amounts for value matching.
+
+## Impact (annual, assumptions in analysis/06_impact.sql)
+- Capacity: ≈ 8.9 FTE / ~14,200 h per year
+  - Invoice posting automation (96% manual today): 5.7 FTE
+  - PO price/quantity change reduction: 1.4 FTE | Payment block reduction: 1.3 FTE | Deleted POs: 0.5 FTE
+- Value (illustrative, low confidence): €2.1M off-contract price leakage on after-the-fact spend;
+  €0.8M recovery from post-invoice price changes (€79.6M base).
